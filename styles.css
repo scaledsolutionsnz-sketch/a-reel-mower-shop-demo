@@ -225,6 +225,8 @@ section{padding:96px 0;position:relative}
 .faq summary::after{content:"+";font-size:1.8rem;line-height:1;color:var(--green);transition:transform .25s;flex:none}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{margin:0 0 22px;color:var(--muted-dk);max-width:72ch}
+/* FAQ nav link (18 Dec 2026): tighter gap on narrow desktops so eight links take no more room than seven did */
+@media (min-width:1061px) and (max-width:1279px){.nav-links{gap:17px}}
 
 /* ---------- CONTACT ---------- */
 .contact{background:var(--dark)}
